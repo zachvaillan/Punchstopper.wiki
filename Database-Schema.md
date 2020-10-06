@@ -19,10 +19,29 @@
 | title       | string    | not null                               |
 | description | string    | not null                               |
 | owner_id    | integer   | not null, indexed, foreign key         |
-| reward_id   | integer   | not null, indexed, foreign key         |
 | created_at  | datetime  | not null                               |
 | updated_at  | datetime  | not null                               |
 * owner_id references users
 * index on owner_id
 * rewards id references rewards 
 * index on reward_id
+
+## backs
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| backer_id   | integer   | not null, indexed, foreign key |
+| project_id  | integer   | not null, indexed, foreign key |
+| reward_id   | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+## rewards
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| min_amount  | integer   | not null              |
+| title       | string    | not null              |
+| delivery    | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
