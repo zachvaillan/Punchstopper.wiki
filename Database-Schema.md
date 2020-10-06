@@ -18,6 +18,7 @@
 | id          | integer   | not null, primary key                  |
 | title       | string    | not null                               |
 | description | string    | not null                               |
-| owner_id    | string    | not null, indexed, unique, foreign key |
+| owner_id    | integer   | not null, indexed, unique, foreign key |
+| reward_id   | integer   | not null, indexed, unique, foreign key |
 | created_at  | datetime  | not null                               |
 | updated_at  | datetime  | not null                               |
