@@ -11,3 +11,13 @@
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
+
+## projects
+| Column Name | Data Type | Details                                |
+|-------------|-----------|----------------------------------------|
+| id          | integer   | not null, primary key                  |
+| title       | string    | not null                               |
+| description | string    | not null                               |
+| owner_id    | string    | not null, indexed, unique, foreign key |
+| created_at  | datetime  | not null                               |
+| updated_at  | datetime  | not null                               |
