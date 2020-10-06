@@ -5,3 +5,13 @@ Punchstopper, a Kickstarter clone, is a crowdfunding web application that allows
 ## 1. Hosting on Heroku
 
 ## 2. New account creation, login, and guest/demo login
+
+## 3. Projects
+
+## 4. Backing Projects and Rewards
+
+## 5. Search
+
+## 6. Categories / Discover Feature
+
+## 7. Production README
