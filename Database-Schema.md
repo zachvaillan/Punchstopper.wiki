@@ -18,6 +18,9 @@
 | id          | integer   | not null, primary key                  |
 | title       | string    | not null                               |
 | description | string    | not null                               |
+| end_date    | data      | not null                               |
+| funding_goal| integer   | not null                               |
+| funding_amnt| integer   | not null                               |
 | owner_id    | integer   | not null, indexed, foreign key         |
 | created_at  | datetime  | not null                               |
 | updated_at  | datetime  | not null                               |
@@ -32,7 +35,7 @@
 | id          | integer   | not null, primary key          |
 | backer_id   | integer   | not null, indexed, foreign key |
 | project_id  | integer   | not null, indexed, foreign key |
-| reward_id   | integer   | not null, indexed, foreign key |
+| reward_id   | integer   | unique, indexed, foreign key   |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
