@@ -38,7 +38,7 @@
   },
 
   errors: {
-    login: ["Incorrect username/password combination"],
+    login: ["Incorrect email/password combination"],
     projectForm: ["Please fill in all required fields"],
     rewardForm: ["Please fill in all required fields"]
   },
