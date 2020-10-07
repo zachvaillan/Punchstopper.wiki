@@ -2,12 +2,13 @@ Welcome to the Punchstopper wiki!
 
 ## Punchstopper Design Documents
 
-* [Backend Routes](https://github.com/zachvaillan/Punchstopper/wiki/Backend-Routes)
+* [MVP List](https://github.com/zachvaillan/Punchstopper/wiki/MVP-List) 
 
 * [Database Schema](https://github.com/zachvaillan/Punchstopper/wiki/Database-Schema)
 
+* [Sample State](https://github.com/zachvaillan/Punchstopper/wiki/Sample-State)
+
 * [Frontend Routes and Components](https://github.com/zachvaillan/Punchstopper/wiki/Frontend-Routes-and-Components)
 
-* [MVP List](https://github.com/zachvaillan/Punchstopper/wiki/MVP-List) 
+* [Backend Routes](https://github.com/zachvaillan/Punchstopper/wiki/Backend-Routes)
 
-* [Sample State](https://github.com/zachvaillan/Punchstopper/wiki/Sample-State)
