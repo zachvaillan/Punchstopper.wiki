@@ -20,7 +20,7 @@
 | description | string    | not null                               |
 | end_date    | data      | not null                               |
 | funding_goal| integer   | not null                               |
-| funding_amnt| integer   | not null                               |
+| funding_amnt| integer   |                                        |
 | owner_id    | integer   | not null, indexed, foreign key         |
 | created_at  | datetime  | not null                               |
 | updated_at  | datetime  | not null                               |
