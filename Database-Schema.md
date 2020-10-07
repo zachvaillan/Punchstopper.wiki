@@ -1,7 +1,7 @@
 ## users
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
+| id              | integer   | not null, primary key, unique     |
 | name            | string    | not null                  |
 | email           | string    | not null, indexed, unique |
 | session_token   | string    | not null, indexed, unique |
@@ -15,7 +15,7 @@
 ## projects
 | Column Name | Data Type | Details                                |
 |-------------|-----------|----------------------------------------|
-| id          | integer   | not null, primary key                  |
+| id          | integer   | not null, primary key, unique                  |
 | title       | string    | not null                               |
 | description | string    | not null                               |
 | end_date    | data      | not null                               |
@@ -32,7 +32,7 @@
 ## backs
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
+| id          | integer   | not null, primary key, unique          |
 | backer_id   | integer   | not null, indexed, foreign key |
 | project_id  | integer   | not null, indexed, foreign key |
 | reward_id   | integer   | unique, indexed, foreign key   |
@@ -42,9 +42,9 @@
 ## rewards
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
+| id          | integer   | not null, primary key, unique |
 | min_amount  | integer   | not null              |
 | title       | string    | not null              |
-| delivery_date| string    | not null              |
+| delivery_date| date     | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
