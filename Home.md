@@ -4,3 +4,6 @@ Backend Routes
 
 Database Schema
 
+Frontend Routes and Components
+
+
