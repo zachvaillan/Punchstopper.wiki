@@ -45,6 +45,6 @@
 | id          | integer   | not null, primary key |
 | min_amount  | integer   | not null              |
 | title       | string    | not null              |
-| delivery    | string    | not null              |
+| delivery_date| string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
