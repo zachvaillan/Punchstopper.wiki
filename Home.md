@@ -6,4 +6,5 @@ Database Schema
 
 Frontend Routes and Components
 
+MVP List 
 
