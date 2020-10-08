@@ -1,9 +1,9 @@
 * /
   * Home
 * /login
-* * SessionForm
+  * SessionForm
 * Signup
-* * SessionForm
+  * SessionForm
 * /discover
-* * ProjectIndex
-* * * ProjectIndexItem
+  * ProjectIndex
+    * ProjectIndexItem
