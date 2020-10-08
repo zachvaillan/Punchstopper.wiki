@@ -7,3 +7,15 @@
 * `/discover`
   * `ProjectIndex`
     * `ProjectIndexItem`
+      * `RewardIndex`
+        * `RewardIndexItem`
+          * `RewardForm`
+* `/project/new`
+  * `ProjectForm`
+    * `RewardForm`
+* `/project/:projectID`
+  * `ProjectShow`
+* `/project/:projectID/edit`
+  * `ProjectForm`
+* `/project/reward/:rewardID`
+  * `RewardForm`
