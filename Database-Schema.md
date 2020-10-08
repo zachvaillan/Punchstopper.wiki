@@ -1,4 +1,4 @@
-## users
+## `users`
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key, unique     |
@@ -12,7 +12,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-## projects
+## `projects`
 | Column Name | Data Type | Details                                |
 |-------------|-----------|----------------------------------------|
 | id          | integer   | not null, primary key, unique                  |
@@ -29,7 +29,7 @@
 * rewards id references rewards 
 * index on reward_id
 
-## backs
+## `backs`
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key, unique          |
@@ -39,7 +39,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-## rewards
+## `rewards`
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key, unique |
