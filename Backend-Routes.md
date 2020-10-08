@@ -14,4 +14,6 @@
 * `PATCH /api/projects/:id` - edit a project
 * `DELETE /api/projects/:id` - delete a project
 ### Rewards
+* `GET /api/projects/project_id/rewards` - returns relevant rewards
+* `GET /api/projects/project_id/rewards/:id` - returns a project
 ### Backs
