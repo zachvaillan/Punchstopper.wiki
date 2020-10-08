@@ -15,5 +15,7 @@
 * `DELETE /api/projects/:id` - delete a project
 ### Rewards
 * `GET /api/projects/project_id/rewards` - returns relevant rewards
-* `GET /api/projects/project_id/rewards/:id` - returns a project
+* `GET /api/projects/project_id/rewards/:id` - returns a reward
+* `POST /api/projects/:id` - create a reward
 ### Backs
+* `POST /api/projects/project_id/rewards/reward_id/` - create a back
