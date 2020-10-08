@@ -1,5 +1,5 @@
 * /
-* * Home
+  * Home
 * /login
 * * SessionForm
 * Signup
