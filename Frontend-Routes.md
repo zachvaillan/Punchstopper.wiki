@@ -1,9 +1,9 @@
-* /
-  * Home
-* /login
-  * SessionForm
-* Signup
-  * SessionForm
-* /discover
-  * ProjectIndex
-    * ProjectIndexItem
+* `/`
+  * `Home`
+* `/login`
+  * `SessionForm`
+* `Signup`
+  * `SessionForm`
+* `/discover`
+  * `ProjectIndex`
+    * `ProjectIndexItem`
