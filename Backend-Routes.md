@@ -9,7 +9,9 @@
 * `DELETE /api/session` - logout
 ### Projects
 * `GET /api/projects` - returns relevant projects (filtered by discover category)
-* `POST /api/projects` - creates a new project
+* `GET /api/projects/:id` - returns a project
+* `POST /api/projects` - create a new project
 * `PATCH /api/projects/:id` - edit a project
+* `DELETE /api/projects/:id` - delete a project
 ### Rewards
 ### Backs
