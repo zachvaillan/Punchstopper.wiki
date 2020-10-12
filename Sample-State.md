@@ -31,6 +31,19 @@
         email: "",
       }
     },
+
+    users: {
+      11: {
+        id: 11,
+        min_amount: ,    
+        title: ,
+      },
+      25: {
+        id: 25,
+        min_amount: ,    
+        title: ,
+      }
+    },
   },
 
   ui: {
