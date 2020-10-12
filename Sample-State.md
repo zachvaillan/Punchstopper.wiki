@@ -32,7 +32,7 @@
       }
     },
 
-    users: {
+    rewards: {
       11: {
         id: 11,
         min_amount: ,    
