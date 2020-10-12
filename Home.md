@@ -1,6 +1,6 @@
 Welcome to the Punchstopper wiki!
 
-* [Live Demo](#)
+[Live Demo](#)
 
 ## Punchstopper Design Documents
 
